@@ -13,7 +13,7 @@
       <link>http://localhost:1313/posts/my-first-post/</link>
       <pubDate>Sat, 11 Jul 2026 10:00:00 +0200</pubDate>
       <guid>http://localhost:1313/posts/my-first-post/</guid>
-      <description>A short summary of the post shown in list views</description>
+      <description>&lt;p&gt;This is my first pospt&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
